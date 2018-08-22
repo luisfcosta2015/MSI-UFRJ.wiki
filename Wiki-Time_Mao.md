@@ -5,3 +5,5 @@ Somos uma equipe má por essência, nosso objeto é modelar softwares malignos p
 Faremos um software maligno para gerenciar as entregas em farmácias, falir pequenos vendedores e conseguir o máximo de lucro possível, para que possamos acumular a maior riqueza possível, logo todos integrarão nosso exército!
 
 Glória ao Time_Mao!
+
+![](https://imgflip.com/i/2gd63v)

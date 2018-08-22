@@ -14,5 +14,11 @@ Glória ao Time_Mao!
 - Gabriel Luna do MAO
 
 # Trabalhos Entregues
+| Atividade | Descrição | Entrega | Link
+| ----|--- |--- |----
+| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link]()   
+
+
+
 
 ![](https://i.imgflip.com/2gd63v.jpg)

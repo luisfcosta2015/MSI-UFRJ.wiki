@@ -1,4 +1,4 @@
-Somos uma equipe má por essência, nosso objeto é modelar softwares malignos para todos os terrestres.
+Somos uma equipe má por essência, nosso objetivo é modelar softwares malignos para todos os terrestres.
 
 ![](https://gz.diarioliberdade.org/media/k2/items/cache/36fce19eb87bf7c3873f697502fe7c04_XL.jpg)
 

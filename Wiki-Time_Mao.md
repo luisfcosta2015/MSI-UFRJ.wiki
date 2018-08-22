@@ -6,4 +6,4 @@ Faremos um software maligno para gerenciar as entregas em farmácias, falir pequ
 
 Glória ao Time_Mao!
 
-![](https://imgflip.com/i/2gd63v.jpg)
+![](https://i.imgflip.com/2gd63v.jpg)

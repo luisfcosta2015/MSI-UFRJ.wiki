@@ -8,4 +8,4 @@
 ### tabela de tarefas concluidas:
 Tarefa| Arquivo | data 
 ---|---|---
-teste | teste | teste 
+5W2H | [Versão 1](https://docs.google.com/document/d/1TOb4yhl9-MPO9uRfJhr2vm9l947_s-lhIQgD77QzYrc/edit?usp=sharing) | 24/08/2018

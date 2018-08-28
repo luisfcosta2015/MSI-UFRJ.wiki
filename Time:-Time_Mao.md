@@ -3,7 +3,7 @@ Página do Time_Mao para disciplina de MSI da UFRJ 2018.2.
 Somos uma equipe má por essência, nosso objetivo é modelar softwares malignos para todos os terrestres.
 
 Como trabalho para disciplina:
-Faremos um software maligno, para gerenciar as entregas em farmácias, falir pequenos vendedores e conseguir o máximo de lucro possível. Pretendemos acumular o máximo de dinheiro possível, custe o que custar.
+Faremos um software maligno, para gerenciar as entregas de produtos farmacêuticos, falir pequenos vendedores e conseguir o máximo de lucro possível. Pretendemos acumular o máximo de dinheiro possível, custe o que custar.
 
 Glória ao Time_Mao!
 

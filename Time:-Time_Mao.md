@@ -16,7 +16,8 @@ Glória ao Time_Mao!
 # Trabalhos Entregues
 | Atividade | Descrição | Entrega | Link
 | ----|--- |--- |----
-| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1OlWHfkwd8pQyrR6yC64XjhXvzU0p3w8sBgJ44Yh8ptk/edit)   
+| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1OlWHfkwd8pQyrR6yC64XjhXvzU0p3w8sBgJ44Yh8ptk/edit) 
+| Pitch | Desenvolvimento do Pitch | 5/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/raw/master/WhatsApp%20Image%202018-09-05%20at%2019.38.39-converted%20(2).pdf)  
 
 
 

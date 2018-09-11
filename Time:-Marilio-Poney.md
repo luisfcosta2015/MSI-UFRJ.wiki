@@ -36,6 +36,5 @@ Trabalhos Entregues
 ==========
 | Atividade | Descrição | Entrega | Link
 | ----|--- |--- |----
-| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link]
-(https://docs.google.com/document/d/1hNlGVbPs55aWvDBjCaYVoADpCrPITD4OVaH96dvcMHM/edit?usp=sharing)
+| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1hNlGVbPs55aWvDBjCaYVoADpCrPITD4OVaH96dvcMHM/edit?usp=sharing)
 | PMC | Project Model Canvas | 10/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Marilio_Poney/PMC_MarilioPoney.JPG)          

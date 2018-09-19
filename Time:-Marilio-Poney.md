@@ -38,3 +38,5 @@ Trabalhos Entregues
 | ----|--- |--- |----
 | 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1hNlGVbPs55aWvDBjCaYVoADpCrPITD4OVaH96dvcMHM/edit?usp=sharing)
 | PMC | Project Model Canvas | 10/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Marilio_Poney/PMC_MarilioPoney.JPG)          
+| EPC | Modelagem EPC | 18/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/16ae62e2a025916c652f9aedc58dcb946067b64b/EPC%20-%20Incri%C3%A7%C3%B5es.pdf)
+| BPMN | Modelagem BPMN | 18/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/16ae62e2a025916c652f9aedc58dcb946067b64b/BPMN%20-%20Inscri%C3%A7%C3%B5es.png)                

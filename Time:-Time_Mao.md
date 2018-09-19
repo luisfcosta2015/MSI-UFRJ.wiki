@@ -18,8 +18,8 @@ Glória ao Time_Mao!
 | ----|--- |--- |----
 | 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1OlWHfkwd8pQyrR6yC64XjhXvzU0p3w8sBgJ44Yh8ptk/edit) 
 | Pitch | Desenvolvimento do Pitch | 5/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/raw/master/WhatsApp%20Image%202018-09-05%20at%2019.38.39-converted%20(2).pdf)  
-
-
+| BPMN | Modelo em BPMN | 19/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/BPMN%20diagram%204.pdf) 
+| EPC | Modelo em EPC | 19/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/Business%20process%205.pdf) 
 
 
 ![](https://i.imgflip.com/2gd63v.jpg)

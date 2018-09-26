@@ -1,4 +1,4 @@
-![imagem da pagina do time](https://techcrunch.com/wp-content/uploads/2015/06/gifgif.gif?w=730&crop=1)
+![imagem da pagina do time](https://orig00.deviantart.net/b3ce/f/2012/018/5/7/gif_gif_2_by_hyperhippy92-d4mrykr.gif)
 ### Integrantes do time:
 * Guido Paes Vincent
 * Filipe Morandi Soares

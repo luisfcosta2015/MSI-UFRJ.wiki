@@ -12,6 +12,7 @@ Glória ao Time_Mao!
 - Carlos do MAO
 - Eduardo do MAO
 - Gabriel Luna do MAO
+- Diego Souza do MAO
 
 # Trabalhos Entregues
 | Atividade | Descrição | Entrega | Link

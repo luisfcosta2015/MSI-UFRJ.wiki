@@ -21,7 +21,9 @@ Glória ao Time_Mao!
 | Pitch | Desenvolvimento do Pitch | 5/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/raw/master/WhatsApp%20Image%202018-09-05%20at%2019.38.39-converted%20(2).pdf)  
 | BPMN | Modelo em BPMN | 19/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/BPMN%20diagram%204.pdf) 
 | EPC | Modelo em EPC | 19/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/Business%20process%205.pdf) 
+| Requisitos Snow Card | 26/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/Cards.rar) 
 | Historias de Usuário | Descrição de Historias de Usuário | 03/10/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/master/userHistory.pdf) 
+
 
 
 ![](https://i.imgflip.com/2gd63v.jpg)

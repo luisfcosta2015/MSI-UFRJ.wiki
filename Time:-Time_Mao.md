@@ -25,8 +25,7 @@ Glória ao Time_Mao!
 | Requisitos Snow Card | Volere |26/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/Time_Mao/Cards.rar) 
 | Historias de Usuário | Descrição de Historias de Usuário | 03/10/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/master/userHistory.pdf) 
 
-
-
+ Casos de uso | Descrição de Casos de Uso | 03/10/2018 | [Link](https://docs.google.com/document/d/1MHTBFIv_gkwXVS3gN2BuctQVdSWJJ_mD6asKIyr8pHo/edit?usp=sharing)
 
 
 ![](https://i.imgflip.com/2gd63v.jpg)

@@ -15,3 +15,4 @@ Requisitos(Volere) | [Versão 1](https://drive.google.com/file/d/1X4lA5kn0kbHgBo
 BPMN|[Versão 1](https://drive.google.com/open?id=1-YbOIqcSo-SLlkQXPp8DYXfLPYmwKYhR) | 3/10/2018
 EPC - 1|[Versão 1](https://drive.google.com/file/d/1163xSCCQ7VuAkxiTiebOcxwMyWg99xmY/view?usp=sharing)|3/10/2018
 EPC - 2|[Versão 1](https://drive.google.com/file/d/1XnQu4kI88E7nhzn3TgIHsgFSWEqLX4Et/view?usp=sharing)|3/10/2018
+Histórias do usuário|[Versão 1](https://drive.google.com/file/d/1vAEEJYmB5sdDp6H_-oUAZfZVgK2huE8E/view?usp=sharing)|10/10/2018

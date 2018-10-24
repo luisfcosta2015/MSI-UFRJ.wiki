@@ -42,4 +42,5 @@ Trabalhos Entregues
 | BPMN | Modelagem BPMN | 18/09/2018 | [Link](https://github.com/luisfcosta2015/MSI-UFRJ/blob/16ae62e2a025916c652f9aedc58dcb946067b64b/BPMN%20-%20Inscri%C3%A7%C3%B5es.png)
 | Organograma | Organograma da SC | 03/10/2018 | [Link](https://docs.google.com/drawings/d/1dIZwZRllsa8_il1qUK1rGpR7rpeamunmVIxLhL87pjE/edit?usp=sharing)
 | Volere | Descrição de requisitos Snow Card | 03/10/2018 | [Link](https://docs.google.com/drawings/d/1oA3JNebAXEdoVPjRYHbBWlOYss7ACpwPQJCbfxV5c7Q/edit?usp=sharing)
-| User Case | Casos de Uso | 10/10/2018 | [Link](https://docs.google.com/document/d/1uRFvx5WHwU5D9e_gHJPGeGSHbTEv03X4dtmdk1zEJYo/edit?usp=drivesdk)                     
+| User Story | História de Usuários | 10/10/2018 | [Link](https://docs.google.com/document/d/1uRFvx5WHwU5D9e_gHJPGeGSHbTEv03X4dtmdk1zEJYo/edit?usp=drivesdk)        
+| User Case | Casos de Uso e UML | 10/10/2018 | [Link](https://docs.google.com/document/d/11K-Lxl39Dh8vOV9QZjlEr9cCJOQZm5uFYIdpw6NhBG8/edit?usp=sharing)                

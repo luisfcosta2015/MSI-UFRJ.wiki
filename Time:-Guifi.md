@@ -2,6 +2,7 @@
 ### Integrantes do time:
 * Guido Paes Vincent
 * Filipe Morandi Soares
+* Tuane Viana
 ### Objetivo do projeto:
 * Criar um sistema que facilite a registro da evoluçao de um paciente e a consulta destes registros pelo paciente e profissionais de saude a quem couber o acesso.
 

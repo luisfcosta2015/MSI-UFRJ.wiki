@@ -45,4 +45,5 @@ Trabalhos Entregues
 | User Story | História de Usuários | 10/10/2018 | [Link](https://docs.google.com/document/d/1uRFvx5WHwU5D9e_gHJPGeGSHbTEv03X4dtmdk1zEJYo/edit?usp=drivesdk)        
 | User Case | Casos de Uso e UML | 24/10/2018 | [Link](https://docs.google.com/document/d/11K-Lxl39Dh8vOV9QZjlEr9cCJOQZm5uFYIdpw6NhBG8/edit?usp=sharing)
 | Scrum | Texto resumo individual | 14/11/2018 | [Kathleen](https://docs.google.com/document/d/1BlnricUqvYpD9FWnAaCeU3Zk8jizwMhEIa6XehbKHAY/edit#heading=h.nrnw03t7conb)
+| Scrum | Texto resumo individual | 28/11/2018 | [Diego](https://docs.google.com/document/d/16XnopsAGo_uE6uelgNuauvw9E9oJuKH__QlH-glDlzQ/edit#)
                 

@@ -46,4 +46,6 @@ Trabalhos Entregues
 | User Case | Casos de Uso e UML | 24/10/2018 | [Link](https://docs.google.com/document/d/11K-Lxl39Dh8vOV9QZjlEr9cCJOQZm5uFYIdpw6NhBG8/edit?usp=sharing)
 | Scrum | Texto resumo individual | 14/11/2018 | [Kathleen](https://docs.google.com/document/d/1BlnricUqvYpD9FWnAaCeU3Zk8jizwMhEIa6XehbKHAY/edit#heading=h.nrnw03t7conb)
 | Scrum | Texto resumo individual | 28/11/2018 | [Diego](https://docs.google.com/document/d/16XnopsAGo_uE6uelgNuauvw9E9oJuKH__QlH-glDlzQ/edit#)
+| Scrum | Texto resumo individual | 28/11/2018 | [Karine](https://docs.google.com/document/d/1y7Vg40lXYnGzfcUxQgsOATKxuU78v6ej6HZD3KlwOhE/edit?usp=sharing)
+
                 

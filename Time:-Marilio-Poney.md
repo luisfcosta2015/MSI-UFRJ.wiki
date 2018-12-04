@@ -47,5 +47,6 @@ Trabalhos Entregues
 | Scrum | Texto resumo individual | 20/11/2018 | [Kathleen](https://docs.google.com/document/d/1BlnricUqvYpD9FWnAaCeU3Zk8jizwMhEIa6XehbKHAY/edit#heading=h.nrnw03t7conb)
 | Scrum | Texto resumo individual | 28/11/2018 | [Diego](https://docs.google.com/document/d/16XnopsAGo_uE6uelgNuauvw9E9oJuKH__QlH-glDlzQ/edit#)
 | Scrum | Texto resumo individual | 28/11/2018 | [Karine](https://docs.google.com/document/d/1y7Vg40lXYnGzfcUxQgsOATKxuU78v6ej6HZD3KlwOhE/edit?usp=sharing)
+| Scrum | Texto resumo individual | 05/12/2018 | [Yves](https://docs.google.com/document/d/1zA8eZro8vEiz52zZO7JKp97mABDV6YLF8vWTaM5vFNw/edit?usp=sharing)
 
                 

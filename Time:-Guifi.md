@@ -17,7 +17,7 @@ BPMN|[Versão 1](https://drive.google.com/open?id=1-YbOIqcSo-SLlkQXPp8DYXfLPYmwK
 EPC - 1|[Versão 1](https://drive.google.com/file/d/1163xSCCQ7VuAkxiTiebOcxwMyWg99xmY/view?usp=sharing)|3/10/2018
 EPC - 2|[Versão 1](https://drive.google.com/file/d/1XnQu4kI88E7nhzn3TgIHsgFSWEqLX4Et/view?usp=sharing)|3/10/2018
 Histórias do usuário|[Versão 3](https://docs.google.com/presentation/d/1fIb8ty7mWPncDDdKtWlxhYxNBlhWH3lDduC-eVFQyDc/edit?usp=sharing)|11/12/2018
-Diagrama de classes|[Versão 2](https://drive.google.com/open?id=172OqXEuv8SxIZ0mW-sgG88ZrdRHx9yeB)|10/11/2018
+Diagrama de classes|[Versão 3](https://drive.google.com/file/d/1FXwYpFWgxM8U2AtmbhgWeD0QgTaeBPVr/view?usp=sharing)|11/12/2018
 Diagrama de caso de uso|[Versão 1](https://drive.google.com/file/d/1Mfq_FO8eu-_LEVzPQSFEUgShjIIPT7K-/view?usp=sharing)|11/12/2018
 Casos de uso|[Versão 1](https://drive.google.com/open?id=1g4eRHKs5paHgPhKv78jmtKUTMWlvpu5z)|14/11/2018
 

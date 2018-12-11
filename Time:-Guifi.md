@@ -16,7 +16,7 @@ Requisitos(Volere) | [Versão 5](https://drive.google.com/file/d/1X4lA5kn0kbHgBo
 BPMN|[Versão 1](https://drive.google.com/open?id=1-YbOIqcSo-SLlkQXPp8DYXfLPYmwKYhR) | 3/10/2018
 EPC - 1|[Versão 1](https://drive.google.com/file/d/1163xSCCQ7VuAkxiTiebOcxwMyWg99xmY/view?usp=sharing)|3/10/2018
 EPC - 2|[Versão 1](https://drive.google.com/file/d/1XnQu4kI88E7nhzn3TgIHsgFSWEqLX4Et/view?usp=sharing)|3/10/2018
-Histórias do usuário|[Versão 2](https://drive.google.com/file/d/1vAEEJYmB5sdDp6H_-oUAZfZVgK2huE8E/view?usp=sharing)|10/12/2018
+Histórias do usuário|[Versão 2](https://docs.google.com/presentation/d/1fIb8ty7mWPncDDdKtWlxhYxNBlhWH3lDduC-eVFQyDc/edit?usp=sharing)|10/12/2018
 Diagrama de classes|[Versão 2](https://drive.google.com/open?id=172OqXEuv8SxIZ0mW-sgG88ZrdRHx9yeB)|10/11/2018
 
 [Aula 6 - Scrum - Texto sobre scrum (Filipe)](http://dontpad.com/filipems/scrum): Este texto foi pedido pelo professor Luís Costa a todos que compareceram a aula dia 08/11/2018.
